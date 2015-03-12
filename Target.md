@@ -11,6 +11,7 @@ The main task of ETL-application is to timely deliver data from external systems
 #
 **Load.** After the data is converted to accommodate DW, step of loading. When loading is recording converted detailed and aggregated data.
 #
-**_References:_**#
-<[ETL poll produces unexpected results](http://www.etltool.com/etl-poll-produces-unexpected-results/)#
+**_References:_**
+#
+<[ETL poll produces unexpected results](http://www.etltool.com/etl-poll-produces-unexpected-results/) #
 <Data Warehouse (a course of lectures).
