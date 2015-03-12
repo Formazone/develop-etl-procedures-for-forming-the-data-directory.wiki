@@ -9,5 +9,5 @@ The main task of ETL-application is to timely deliver data from external systems
 **Extract.** To start the ETL- process, it's necessary to retrieve data from one or more sources and to prepare them to phase conversion. The purpose of the data extraction step - bring data from disparate sources into a database.
 >
 **Transform.** After data collection is complete , you must convert them to accommodate the new location. The objective of phase transformation of data - to eliminate discrepancies in schema and attribute value conventions. A set of rules and scripts, usually performs the conversion of data from the source schema to the destination schema. 
->
+>>
 **Load.** After the data is converted to accommodate DW, step of loading. When loading is recording converted detailed and aggregated data.
