@@ -23,4 +23,4 @@ When designing the filling process fact tables, designer decides main tasks:
 #
 **_References:_**
 #
-< Data Warehouse (a course of lectures)
+> Data Warehouse (a course of lectures)
