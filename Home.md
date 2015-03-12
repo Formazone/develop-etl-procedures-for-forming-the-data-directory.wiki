@@ -11,3 +11,4 @@ _On this wiki page you can read about:_
 * [Target] (https://github.com/Formazone/develop-etl-procedures-for-forming-the-data-directory/wiki/Target)
 * [Project development] (https://github.com/Formazone/develop-etl-procedures-for-forming-the-data-directory/wiki/Project_development)
 * [User development] (https://github.com/Formazone/develop-etl-procedures-for-forming-the-data-directory/wiki/User_development)
+* [References] (https://github.com/Formazone/develop-etl-procedures-for-forming-the-data-directory/wiki/Reference)
