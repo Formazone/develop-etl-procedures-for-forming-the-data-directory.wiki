@@ -1,12 +1,12 @@
 Welcome to the develop-etl-procedures-for-forming-the-data-directory wiki!
 
-1. Элемент 1
-2. Элемент 2
-3. Элемент 3
-   * Элемент 3a
-   * Элемент 3b
-
-As Kanye West said:
-
-> We're living the future so
-> the present is our past.
+In computing, Extract, Transform and Load (ETL) refers to a process in database usage and especially in data warehousing that:
+#
+* Extracts data from homogeneous or heterogeneous data sources
+* Transforms the data for storing it in proper format or structure for querying and analysis purpose
+* Loads it into the final target (database, more specifically, operational data store, data mart, or data warehouse)
+#
+On this wiki page you can read about:
+* [Target] (https://github.com/Formazone/develop-etl-procedures-for-forming-the-data-directory/wiki/Target)
+* [Project development] (https://github.com/Formazone/develop-etl-procedures-for-forming-the-data-directory/wiki/Project_development)
+* [User development] (https://github.com/Formazone/develop-etl-procedures-for-forming-the-data-directory/wiki/User_development)
