@@ -13,6 +13,6 @@ The main task of ETL-application is to timely deliver data from external systems
 #
 **_References:_**
 #
-<[ETL poll produces unexpected results](http://www.etltool.com/etl-poll-produces-unexpected-results/)
+>[ETL poll produces unexpected results](http://www.etltool.com/etl-poll-produces-unexpected-results/)
 #
-<Data Warehouse (a course of lectures).
+>Data Warehouse (a course of lectures).
