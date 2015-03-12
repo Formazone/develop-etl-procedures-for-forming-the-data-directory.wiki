@@ -21,5 +21,6 @@ When designing the filling process fact tables, designer decides main tasks:
 * Сonsider the process of loading aggregates.
 
 #
-**_References_**
+**_References:_**
+#
 < Data Warehouse (a course of lectures)
