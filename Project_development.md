@@ -13,7 +13,7 @@ When designing the filling process fact tables, designer decides main tasks:
 * Consider the process of loading the tables of facts;
 * Review and analyze the constructed aggregates;
 * Сonsider the process of loading aggregates.
-#
+*
 #
 The process of loading fact tables can be of two types: initial loading and periodic load change.
 #
