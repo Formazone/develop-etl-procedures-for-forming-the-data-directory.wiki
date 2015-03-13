@@ -6,8 +6,8 @@ Data warehouses are typically assembled from a variety of data sources with diff
 #
 The main task of ETL-application is to timely deliver data from external systems in the users system. As a rule, ETL- applications are used when transferring data to the external DW BI systems. Therefore, the organization of the ETL process is part of a project to develop DW.
 #
+###### ETL-process
 ![ETL-process](http://upload.wikimedia.org/wikipedia/en/d/db/Datawarehouse.png)
-[ETL-process]
 #
 **Extract.** To start the ETL- process, it's necessary to retrieve data from one or more sources and to prepare them to phase conversion. The purpose of the data extraction step - bring data from disparate sources into a database.
 #
