@@ -6,7 +6,7 @@ Data warehouses are typically assembled from a variety of data sources with diff
 #
 The main task of ETL-application is to timely deliver data from external systems in the users system. As a rule, ETL- applications are used when transferring data to the external DW BI systems. Therefore, the organization of the ETL process is part of a project to develop DW.
 #
-![ETL-process](https://www.google.ru/search?q=etl&newwindow=1&espv=2&biw=1920&bih=965&tbm=isch&tbo=u&source=univ&sa=X&ei=ZNACVefHCpDhaMyygdgK&ved=0CCkQsAQ#imgdii=_&imgrc=fBSLu9j-sGOeMM%253A%3BszlFBVTpjlAthM%3Bhttp%253A%252F%252Fwww.saedsayad.com%252Fimages%252FETL.png%3Bhttp%253A%252F%252Fwww.saedsayad.com%252Fdata_preparation.htm%3B581%3B242)
+![ETL-process](https://www.google.ru/search?q=etl&newwindow=1&espv=2&biw=1920&bih=965&tbm=isch&tbo=u&source=univ&sa=X&ei=ZNACVefHCpDhaMyygdgK&ved=0CCkQsAQ#imgdii=_&imgrc=t1hmdMVV_lXrLM%253A%3BRGQJTjVzY_saoM%3Bhttp%253A%252F%252Fwww.leganto.com%252Fwp-content%252Fuploads%252FResources%252FODS%252FODS_Best_Practices_files%252Fimage001.png%3Bhttp%253A%252F%252Fwww.leganto.com%252F%253Fpage_id%253D2015%3B571%3B287)
 #
 **Extract.** To start the ETL- process, it's necessary to retrieve data from one or more sources and to prepare them to phase conversion. The purpose of the data extraction step - bring data from disparate sources into a database.
 #
