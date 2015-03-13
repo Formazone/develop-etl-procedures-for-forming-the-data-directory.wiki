@@ -7,3 +7,5 @@ As a result, we obtain a work formed by:
 * dynamic tables (mapping)
 * target tables
 * constraints
+
+Developer name Formanyuk Ivan
