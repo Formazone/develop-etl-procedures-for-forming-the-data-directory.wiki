@@ -9,7 +9,7 @@ The main task of ETL-application is to timely deliver data from external systems
 ###### ETL-process
 ![ETL-process](http://www.itwissen.info/bilder/etl-prozess-extraktion-transformation-ladung.png)
 #
-In this picture we can see the 3 stages of the design ETL-process
+In this picture we can see the 3 stages of the design ETL-process.
 #
 **1. Extract.** To start the ETL- process, it's necessary to retrieve data from one or more sources and to prepare them to phase conversion. The purpose of the data extraction step - bring data from disparate sources into a database.
 #
